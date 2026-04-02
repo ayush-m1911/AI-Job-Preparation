@@ -1,135 +1,169 @@
-🚀 AI-Powered Job Preparation Platform
+# 🚀 AI-Powered Job Preparation Platform
 
-A production-ready full-stack application that helps users optimize their resumes, analyze job descriptions, and prepare for interviews using AI-driven insights.
+A production-ready full-stack application that helps users optimize resumes, analyze job descriptions, and prepare for interviews using AI-driven insights.
 
-📌 Overview
+---
 
-This application enables users to:
+## 📌 Overview
 
-Upload and analyze resumes
-Compare resumes with job descriptions
-Identify skill gaps
-Generate personalized interview questions
-Export ATS-optimized resumes as PDFs
+This platform allows users to:
+- Upload and analyze resumes
+- Compare resumes with job descriptions
+- Identify skill gaps
+- Generate personalized interview questions
+- Export ATS-optimized resumes as PDFs
 
-Built with a scalable 4-layer architecture, the platform integrates modern web technologies with AI capabilities to deliver a seamless user experience.
+Built using a scalable 4-layer architecture, ensuring clean and maintainable code.
 
-✨ Features
-🔐 Authentication & Security
-JWT-based authentication system
-Token blacklisting for secure session management
-Protected routes for authorized access
-🧠 AI-Powered Analysis
-Resume parsing using Gemini API
-Job description comparison
-Skill gap detection
-AI-generated:
-Technical interview questions
-Behavioral interview questions
-📄 Resume & PDF Generation
-Dynamic resume enhancement
-ATS-optimized formatting
-PDF generation using Puppeteer
-🌐 Frontend
-Built with React.js
-Styled using SCSS
-Responsive and clean UI
-Context API for state management
-Custom hooks for reusable logic
-⚙️ Backend
-Node.js + Express.js
-RESTful API architecture
-File uploads handled via Multer
-MongoDB Atlas for persistent storage
-🏗️ Architecture
+---
 
-The project follows a 4-layer architecture:
+## ✨ Features
 
-UI Layer (React + SCSS)
-↓
-Service Layer (API calls)
-↓
-State Management (Context API)
-↓
+### 🔐 Authentication & Security
+- JWT-based authentication
+- Token blacklisting for secure session management
+- Protected routes for authorized users
+
+### 🧠 AI-Powered Analysis
+- Resume parsing using Gemini API
+- Job description comparison
+- Skill gap detection
+- AI-generated technical and behavioral interview questions
+
+### 📄 Resume & PDF Generation
+- Dynamic resume enhancement
+- ATS-friendly formatting
+- PDF generation using Puppeteer
+
+### 🌐 Frontend
+- React.js with SCSS styling
+- Responsive and clean UI
+- Context API for state management
+- Custom hooks for reusable logic
+
+### ⚙️ Backend
+- Node.js and Express.js
+- RESTful APIs
+- File uploads using Multer
+- MongoDB Atlas integration
+
+---
+
+## 🏗️ Architecture
+
+UI Layer (React + SCSS)  
+↓  
+Service Layer (API Calls)  
+↓  
+State Management (Context API)  
+↓  
 Backend API (Node.js + Express + MongoDB)
 
-This ensures:
+---
 
-Scalability
-Maintainability
-Clean separation of concerns
-🛠️ Tech Stack
-Frontend
-React.js
-SCSS
-Context API
-Backend
-Node.js
-Express.js
-Database
-MongoDB Atlas
-AI Integration
-Gemini API
-Other Tools
-Puppeteer (PDF generation)
-Multer (file handling)
-JWT (authentication)
-⚙️ Installation & Setup
-1. Clone the repository
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
-2. Setup Backend
-cd backend
-npm install
+## 🛠️ Tech Stack
 
-Create a .env file:
+**Frontend**
+- React.js
+- SCSS
+- Context API
 
-PORT=5000
-MONGO_URI=your_mongodb_uri
-JWT_SECRET=your_secret
-GEMINI_API_KEY=your_api_key
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB Atlas
+
+**AI Integration**
+- Gemini API
+
+**Other Tools**
+- Puppeteer
+- Multer
+- JWT
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+git clone https://github.com/your-username/your-repo.git  
+cd your-repo  
+
+---
+
+### 2. Setup Backend
+cd backend  
+npm install  
+
+Create a `.env` file:
+PORT=5000  
+MONGO_URI=your_mongodb_uri  
+JWT_SECRET=your_secret  
+GEMINI_API_KEY=your_api_key  
 
 Run backend:
+npm run dev  
 
-npm run dev
-3. Setup Frontend
-cd frontend
-npm install
-npm start
-📂 Project Structure
-/frontend
-  /components
-  /pages
-  /context
-  /hooks
+---
 
-/backend
-  /controllers
-  /routes
-  /middlewares
-  /models
-  /services
-🚀 Key Highlights
-End-to-end full-stack implementation
-AI-driven resume and interview preparation
-Secure authentication with token invalidation
-Clean and scalable architecture
-Real-world project suitable for production
-📌 Future Improvements
-Role-based access control
-Resume scoring system
-Real-time interview simulation
-Multi-language support
-Advanced analytics dashboard
-🤝 Contribution
+### 3. Setup Frontend
+cd frontend  
+npm install  
+npm start  
 
-Contributions are welcome!
-Feel free to fork the repo and submit a pull request.
+---
 
-📜 License
+## 📂 Project Structure
+
+/frontend  
+  /components  
+  /pages  
+  /context  
+  /hooks  
+
+/backend  
+  /controllers  
+  /routes  
+  /middlewares  
+  /models  
+  /services  
+
+---
+
+## 🚀 Key Highlights
+
+- End-to-end full-stack implementation  
+- AI-powered resume and interview preparation  
+- Secure authentication with token invalidation  
+- Clean and scalable architecture  
+- Production-ready design  
+
+---
+
+## 📌 Future Improvements
+
+- Role-based access control  
+- Resume scoring system  
+- Real-time interview simulation  
+- Multi-language support  
+- Analytics dashboard  
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome. Fork the repository and submit a pull request.
+
+---
+
+## 📜 License
 
 This project is licensed under the MIT License.
 
-💡 Inspiration
+---
 
-Built to simplify and enhance the job preparation process using AI and modern web technologies.
+## 💡 Note
+
+If this project is inspired by an existing implementation, proper credit should be given and significant improvements are recommended.
