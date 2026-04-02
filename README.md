@@ -88,7 +88,7 @@ Backend API (Node.js + Express + MongoDB)
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
-git clone [https://github.com/your-username/your-repo.git](https://github.com/ayush-m1911/AI-Job-Preparation.git)  
+git clone [https://github.com/ayush-m1911/AI-Job-Preparation.git](https://github.com/ayush-m1911/AI-Job-Preparation.git)  
 cd your-repo  
 
 ---
